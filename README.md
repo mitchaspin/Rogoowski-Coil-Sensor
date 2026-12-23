@@ -1,0 +1,1 @@
+Each one of these notebooks take csv files of a primary pulse, and a voltage read from a rogowski coil. User must input the correct specifications of their rogowski coil to retrieve an accurate recovered signal.
